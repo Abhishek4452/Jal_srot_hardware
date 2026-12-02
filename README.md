@@ -160,19 +160,7 @@ Explore the hardware development and implementation of JALSROT.
 ### Hardware Setup
 
 <p align="center">
-  <img src="./gallery/hardware_setup.jpg" width="80%" alt="JALSROT Hardware Setup">
-</p>
-
-### System Architecture
-
-<p align="center">
-  <img src="./gallery/system_architecture.png" width="90%" alt="JALSROT System Architecture">
-</p>
-
-### Individual Components
-
-<p align="center">
-  <img src="./gallery/components.jpg" width="80%" alt="JALSROT Electronic Components">
+  <img src="./photo/schematic_diagram.png" width="80%" alt="JALSROT Hardware Setup">
 </p>
 
 
