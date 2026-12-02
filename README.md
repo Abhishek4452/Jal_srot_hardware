@@ -153,50 +153,29 @@ Proper voltage regulation, grounding, and power distribution are essential for r
 ---
 
 ## 🔌 Hardware Block Diagram
+## 📸 Project Gallery
 
-The following diagram illustrates the proposed system architecture.
+Explore the hardware development and implementation of JALSROT.
 
-```text
-                 SOLAR POWER SUBSYSTEM
-                         |
-                    Solar Panel
-                         |
-                Solar Charge Controller
-                         |
-                  Battery + BMS
-                         |
-                         v
-                POWER REGULATION
-                         |
-              DC-DC Buck Converter
-                         |
-              +----------+----------+
-              |                     |
-              v                     v
-          ESP32 MCU              A7670C
-              |                  4G LTE
-              |                     |
-      +-------+-------+             |
-      |       |       |             |
-      v       v       v             |
-   Ultrasonic Flow  DS18B20         |
-   Sensor    Sensor  Temperature    |
-      |       |       |             |
-      +-------+-------+             |
-              |                     |
-        Data Processing              |
-              |                     |
-              +---------------------+
-                         |
-                         v
-                 Remote Data Platform
-                         |
-                         v
-                  Water Monitoring
-                    & Analytics
-```
+### Hardware Setup
 
----
+<p align="center">
+  <img src="./gallery/hardware_setup.jpg" width="80%" alt="JALSROT Hardware Setup">
+</p>
+
+### System Architecture
+
+<p align="center">
+  <img src="./gallery/system_architecture.png" width="90%" alt="JALSROT System Architecture">
+</p>
+
+### Individual Components
+
+<p align="center">
+  <img src="./gallery/components.jpg" width="80%" alt="JALSROT Electronic Components">
+</p>
+
+
 
 ## 📦 Finalized Hardware Components
 
@@ -216,24 +195,7 @@ The following components were selected after comparing their technical specifica
 | Battery Protection | Integrated BMS |
 | Solar Charging | CN3791 / PWM charge controller |
 
-### Estimated Hardware Cost
 
-The finalized hardware comparison report estimates the cost of the seven primary electronic components as follows:
-
-| Component | Estimated Cost |
-|---|---:|
-| JSN-SR04T | ₹400 |
-| YFDN50 (G2) | ₹2,019 |
-| DS18B20 | ₹149 |
-| ESP32-S3 | ₹854 |
-| OLED Display | ₹200 |
-| A7670C | ₹2,300 |
-| XL4015 | ₹235 |
-| **Total** | **₹6,157** |
-
-*Note: This is the estimated subtotal from the hardware comparison report, not the complete installation cost. Solar panel, battery, charge controller, enclosure, wiring, and other installation materials are not included.*
-
----
 
 ## 🌍 Applications in Rural Development
 
